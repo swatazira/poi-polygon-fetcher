@@ -1,0 +1,11 @@
+poi_id,name,lat,lon,country,address
+036-103040717,ANZ,-30.51318,151.6649,AUS,"206 Beardy St, Armidale NSW 2350, Australia"
+036-35242995,Nab,-27.57067,153.06199,,"14 Zamia St, Sunnybank QLD 4109, Australia"
+036-1939488,Travelodge Hotels,-32.0633,115.7572,AUS,"142 Hampton Rd, Fremantle WA 6160, Australia"
+036-102993589,Terrywhite Chemmart No,-34.9216,138.63245,,"116 The Parade, Norwood SA 5067, Australia"
+036-508050,Bakers Delight,-37.885874,144.988051,AUS,"120 Ormond Rd, Elwood, VIC, Australia, 3184"
+036-110619333,British Petroleum,-43.029098,147.049626,,60 Main Road Huonville 7030 TAS
+demo_uk_downing_st,"10 Downing Street (landmark, demo)",51.5034,-0.1276,,
+demo_us_empire_state,"Empire State Building (landmark, demo)",40.7484,-73.9857,USA,
+demo_in_mumbai_cst,"Mumbai CST station (landmark, demo)",18.9398,72.8355,,
+demo_ke_kicc,"KICC Nairobi (landmark, demo)",-1.2881,36.8228,,

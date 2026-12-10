@@ -1,0 +1,8 @@
+fiona>=1.10
+pyproj>=3.6
+shapely>=2.0
+duckdb>=1.4
+pandas>=2.0
+streamlit>=1.50
+folium>=0.20
+streamlit-folium>=0.25
